@@ -43,3 +43,196 @@
 19:12:26.517 [main] INFO  api.test.UserTests2 - ******  Updating User details **********
 19:12:27.702 [main] INFO  api.test.UserTests2 - ******  User details are updated  **********
 19:12:28.941 [main] INFO  api.test.UserTests2 - ******  Deleted User  **********
+12:12:05.629 [main] INFO  api.test.UserTests - ******  Creating User  **********
+12:12:10.057 [main] INFO  api.test.UserTests - ******  User created  **********
+12:12:10.079 [main] INFO  api.test.UserTests - ******  Reading User details  **********
+12:12:12.119 [main] INFO  api.test.UserTests - ******  User details are displayed  **********
+12:12:12.130 [main] INFO  api.test.UserTests - ******  Updating User details **********
+12:12:13.295 [main] INFO  api.test.UserTests - ******  User details are updated  **********
+12:12:14.514 [main] INFO  api.test.UserTests - ******  Deleted User  **********
+13:12:47.635 [main] INFO  api.test.StoreTests - ******* Reading Store Inventory  *************
+13:12:51.514 [main] INFO  api.test.StoreTests - ******* Store inventory displayed *************
+13:12:51.541 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+13:12:53.223 [main] INFO  api.test.StoreTests - ******* Get PET details by orderID *************
+13:12:53.306 [main] INFO  api.test.StoreTests - ******* Delete PET by orderID *************
+14:12:20.355 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+14:12:13.939 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+14:12:19.275 [main] INFO  api.test.StoreTests - ******* PET Order created *************
+14:12:25.452 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+14:12:55.428 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+14:12:00.984 [main] INFO  api.test.StoreTests - ******* PET Order created *************
+14:12:17.897 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+14:12:07.037 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+14:12:12.275 [main] INFO  api.test.StoreTests - ******* PET Order created *************
+14:12:42.752 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+14:12:48.229 [main] INFO  api.test.StoreTests - ******* PET Order created *************
+14:12:58.701 [main] INFO  api.test.StoreTests - ******* Reading Store Inventory  *************
+14:12:03.060 [main] INFO  api.test.StoreTests - ******* Store inventory displayed *************
+14:12:03.073 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+14:12:05.470 [main] INFO  api.test.StoreTests - ******* PET Order created *************
+14:12:05.480 [main] INFO  api.test.StoreTests - ******* Get PET details by orderID *************
+14:12:05.588 [main] INFO  api.test.StoreTests - ******* Delete PET by orderID *************
+14:12:25.485 [main] INFO  api.test.StoreTests - ******* Reading Store Inventory  *************
+14:12:29.554 [main] INFO  api.test.StoreTests - ******* Store inventory displayed *************
+14:12:29.571 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+14:12:32.111 [main] INFO  api.test.StoreTests - ******* PET Order created *************
+14:12:32.125 [main] INFO  api.test.StoreTests - ******* Get PET details by orderID *************
+14:12:33.318 [main] INFO  api.test.StoreTests - ********* PET details by orderID are displayed *************
+20:12:25.853 [main] INFO  api.test.StoreTests - ******* Reading Store Inventory  *************
+20:12:30.955 [main] INFO  api.test.StoreTests - ******* Store inventory displayed *************
+20:12:30.966 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+20:12:34.433 [main] INFO  api.test.StoreTests - ******* PET Order created *************
+20:12:34.443 [main] INFO  api.test.StoreTests - ******* Get PET details by orderID *************
+20:12:36.655 [main] INFO  api.test.StoreTests - ********* PET details by orderID are displayed *************
+20:12:36.661 [main] INFO  api.test.StoreTests - ******* Delete PET by orderID *************
+20:12:41.708 [main] INFO  api.test.StoreTests - ******* PET by orderID is deleted *************
+20:12:59.708 [main] INFO  api.test.StoreTests - ******* Reading Store Inventory  *************
+20:12:05.937 [main] INFO  api.test.StoreTests - ******* Store inventory displayed *************
+20:12:05.950 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+20:12:09.422 [main] INFO  api.test.StoreTests - ******* Get PET details by orderID *************
+20:12:12.855 [main] INFO  api.test.StoreTests - ********* PET details by orderID are displayed *************
+20:12:12.872 [main] INFO  api.test.StoreTests - ******* Delete PET by orderID *************
+20:12:15.172 [main] INFO  api.test.StoreTests - ******* PET by orderID is deleted *************
+20:12:15.962 [main] INFO  api.test.StoreTests - ******* Reading Store Inventory  *************
+20:12:19.991 [main] INFO  api.test.StoreTests - ******* Store inventory displayed *************
+20:12:20.008 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+20:12:22.522 [main] INFO  api.test.StoreTests - ******* Get PET details by orderID *************
+20:12:23.712 [main] INFO  api.test.StoreTests - ********* PET details by orderID are displayed *************
+20:12:23.724 [main] INFO  api.test.StoreTests - ******* Delete PET by orderID *************
+20:12:25.152 [main] INFO  api.test.StoreTests - ******* PET by orderID is deleted *************
+20:12:31.725 [main] INFO  api.test.StoreTests - ******* Reading Store Inventory  *************
+20:12:35.888 [main] INFO  api.test.StoreTests - ******* Store inventory displayed *************
+20:12:35.903 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+20:12:38.440 [main] INFO  api.test.StoreTests - ******* Get PET details by orderID *************
+20:12:39.629 [main] INFO  api.test.StoreTests - ********* PET details by orderID are displayed *************
+20:12:39.642 [main] INFO  api.test.StoreTests - ******* Delete PET by orderID *************
+20:12:40.772 [main] INFO  api.test.StoreTests - ******* PET by orderID is deleted *************
+20:12:14.296 [main] INFO  api.test.StoreTests - ******* Reading Store Inventory  *************
+20:12:18.333 [main] INFO  api.test.StoreTests - ******* Store inventory displayed *************
+20:12:18.353 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+20:12:20.861 [main] INFO  api.test.StoreTests - ******* PET Order created *************
+20:12:20.871 [main] INFO  api.test.StoreTests - ******* Get PET details by orderID *************
+20:12:22.123 [main] INFO  api.test.StoreTests - ********* PET details by orderID are displayed *************
+20:12:22.133 [main] INFO  api.test.StoreTests - ******* Delete PET by orderID *************
+20:12:23.339 [main] INFO  api.test.StoreTests - ******* PET by orderID is deleted *************
+22:12:11.525 [main] INFO  api.test.StoreTests2 - ******* Reading Store Inventory  *************
+22:12:15.792 [main] INFO  api.test.StoreTests2 - ******* Store inventory displayed *************
+22:12:15.804 [main] INFO  api.test.StoreTests2 - ******* Creating PET Order *************
+22:12:18.704 [main] INFO  api.test.StoreTests2 - ******* PET Order created *************
+22:12:18.713 [main] INFO  api.test.StoreTests2 - ******* Get PET details by orderID *************
+22:12:20.182 [main] INFO  api.test.StoreTests2 - ********* PET details by orderID are displayed *************
+22:12:20.205 [main] INFO  api.test.StoreTests2 - ******* Delete PET by orderID *************
+22:12:21.622 [main] INFO  api.test.StoreTests2 - ******* PET by orderID is deleted *************
+22:12:36.214 [main] INFO  api.test.UserTests - ******  Creating User  **********
+22:12:40.994 [main] INFO  api.test.UserTests - ******  User created  **********
+22:12:41.016 [main] INFO  api.test.UserTests - ******  Reading User details  **********
+22:12:43.532 [main] INFO  api.test.UserTests - ******  User details are displayed  **********
+22:12:43.548 [main] INFO  api.test.UserTests - ******  Updating User details **********
+22:12:45.008 [main] INFO  api.test.UserTests - ******  User details are updated  **********
+22:12:46.379 [main] INFO  api.test.UserTests - ******  Deleted User  **********
+22:12:47.040 [main] INFO  api.test.StoreTests - ******* Reading Store Inventory  *************
+22:12:48.300 [main] INFO  api.test.StoreTests - ******* Store inventory displayed *************
+22:12:48.316 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+22:12:49.960 [main] INFO  api.test.StoreTests - ******* PET Order created *************
+22:12:49.982 [main] INFO  api.test.StoreTests - ******* Get PET details by orderID *************
+22:12:51.390 [main] INFO  api.test.StoreTests - ********* PET details by orderID are displayed *************
+22:12:51.405 [main] INFO  api.test.StoreTests - ******* Delete PET by orderID *************
+22:12:52.890 [main] INFO  api.test.StoreTests - ******* PET by orderID is deleted *************
+22:12:52.909 [main] INFO  api.test.StoreTests2 - ******* Reading Store Inventory  *************
+22:12:54.293 [main] INFO  api.test.StoreTests2 - ******* Store inventory displayed *************
+22:12:54.303 [main] INFO  api.test.StoreTests2 - ******* Creating PET Order *************
+22:12:55.820 [main] INFO  api.test.StoreTests2 - ******* PET Order created *************
+22:12:55.832 [main] INFO  api.test.StoreTests2 - ******* Get PET details by orderID *************
+22:12:57.325 [main] INFO  api.test.StoreTests2 - ********* PET details by orderID are displayed *************
+22:12:57.337 [main] INFO  api.test.StoreTests2 - ******* Delete PET by orderID *************
+22:12:58.730 [main] INFO  api.test.StoreTests2 - ******* PET by orderID is deleted *************
+22:12:53.086 [main] INFO  api.test.UserTests - ******  Creating User  **********
+22:12:57.813 [main] INFO  api.test.UserTests - ******  User created  **********
+22:12:57.846 [main] INFO  api.test.UserTests - ******  Reading User details  **********
+22:12:00.355 [main] INFO  api.test.UserTests - ******  User details are displayed  **********
+22:12:00.369 [main] INFO  api.test.UserTests - ******  Updating User details **********
+22:12:01.854 [main] INFO  api.test.UserTests - ******  User details are updated  **********
+22:12:03.216 [main] INFO  api.test.UserTests - ******  Deleted User  **********
+22:12:03.446 [main] INFO  api.test.UserTests2 - ******  Creating User  **********
+22:12:04.821 [main] INFO  api.test.UserTests2 - ******  User created  **********
+22:12:04.836 [main] INFO  api.test.UserTests2 - ******  Reading User details  **********
+22:12:06.207 [main] INFO  api.test.UserTests2 - ******  User details are displayed  **********
+22:12:06.215 [main] INFO  api.test.UserTests2 - ******  Updating User details **********
+22:12:07.529 [main] INFO  api.test.UserTests2 - ******  User details are updated  **********
+22:12:09.036 [main] INFO  api.test.UserTests2 - ******  Deleted User  **********
+22:12:25.474 [main] INFO  api.test.StoreTests - ******* Reading Store Inventory  *************
+22:12:26.911 [main] INFO  api.test.StoreTests - ******* Store inventory displayed *************
+22:12:26.922 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+22:12:28.570 [main] INFO  api.test.StoreTests - ******* PET Order created *************
+22:12:28.576 [main] INFO  api.test.StoreTests - ******* Get PET details by orderID *************
+22:12:29.927 [main] INFO  api.test.StoreTests - ********* PET details by orderID are displayed *************
+22:12:29.937 [main] INFO  api.test.StoreTests - ******* Delete PET by orderID *************
+22:12:31.385 [main] INFO  api.test.StoreTests - ******* PET by orderID is deleted *************
+22:12:31.398 [main] INFO  api.test.StoreTests2 - ******* Reading Store Inventory  *************
+22:12:32.699 [main] INFO  api.test.StoreTests2 - ******* Store inventory displayed *************
+22:12:32.712 [main] INFO  api.test.StoreTests2 - ******* Creating PET Order *************
+22:12:34.144 [main] INFO  api.test.StoreTests2 - ******* PET Order created *************
+22:12:34.154 [main] INFO  api.test.StoreTests2 - ******* Get PET details by orderID *************
+22:12:35.561 [main] INFO  api.test.StoreTests2 - ********* PET details by orderID are displayed *************
+22:12:35.571 [main] INFO  api.test.StoreTests2 - ******* Delete PET by orderID *************
+22:12:36.824 [main] INFO  api.test.StoreTests2 - ******* PET by orderID is deleted *************
+23:12:52.737 [main] INFO  api.test.UserTests - ******  Creating User  **********
+23:12:57.580 [main] INFO  api.test.UserTests - ******  User created  **********
+23:12:57.600 [main] INFO  api.test.UserTests - ******  Reading User details  **********
+23:12:59.985 [main] INFO  api.test.UserTests - ******  User details are displayed  **********
+23:12:59.990 [main] INFO  api.test.UserTests - ******  Updating User details **********
+23:12:01.345 [main] INFO  api.test.UserTests - ******  User details are updated  **********
+23:12:02.812 [main] INFO  api.test.UserTests - ******  Deleted User  **********
+23:12:02.944 [main] INFO  api.test.UserTests2 - ******  Creating User  **********
+23:12:04.386 [main] INFO  api.test.UserTests2 - ******  User created  **********
+23:12:04.391 [main] INFO  api.test.UserTests2 - ******  Reading User details  **********
+23:12:05.923 [main] INFO  api.test.UserTests2 - ******  User details are displayed  **********
+23:12:05.930 [main] INFO  api.test.UserTests2 - ******  Updating User details **********
+23:12:07.259 [main] INFO  api.test.UserTests2 - ******  User details are updated  **********
+23:12:08.556 [main] INFO  api.test.UserTests2 - ******  Deleted User  **********
+23:12:25.265 [main] INFO  api.test.StoreTests - ******* Reading Store Inventory  *************
+23:12:26.683 [main] INFO  api.test.StoreTests - ******* Store inventory displayed *************
+23:12:26.689 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+23:12:28.201 [main] INFO  api.test.StoreTests - ******* PET Order created *************
+23:12:28.203 [main] INFO  api.test.StoreTests - ******* Get PET details by orderID *************
+23:12:29.454 [main] INFO  api.test.StoreTests - ********* PET details by orderID are displayed *************
+23:12:29.458 [main] INFO  api.test.StoreTests - ******* Delete PET by orderID *************
+23:12:30.944 [main] INFO  api.test.StoreTests - ******* PET by orderID is deleted *************
+23:12:30.954 [main] INFO  api.test.StoreTests2 - ******* Reading Store Inventory  *************
+23:12:32.527 [main] INFO  api.test.StoreTests2 - ******* Store inventory displayed *************
+23:12:32.531 [main] INFO  api.test.StoreTests2 - ******* Creating PET Order *************
+23:12:34.010 [main] INFO  api.test.StoreTests2 - ******* PET Order created *************
+23:12:34.013 [main] INFO  api.test.StoreTests2 - ******* Get PET details by orderID *************
+23:12:35.283 [main] INFO  api.test.StoreTests2 - ********* PET details by orderID are displayed *************
+23:12:35.286 [main] INFO  api.test.StoreTests2 - ******* Delete PET by orderID *************
+23:12:36.911 [main] INFO  api.test.StoreTests2 - ******* PET by orderID is deleted *************
+23:12:01.197 [main] INFO  api.test.UserTests - ******  Creating User  **********
+23:12:06.236 [main] INFO  api.test.UserTests - ******  User created  **********
+23:12:06.258 [main] INFO  api.test.UserTests - ******  Reading User details  **********
+23:12:08.947 [main] INFO  api.test.UserTests - ******  User details are displayed  **********
+23:12:08.952 [main] INFO  api.test.UserTests - ******  Updating User details **********
+23:12:10.300 [main] INFO  api.test.UserTests - ******  User details are updated  **********
+23:12:11.694 [main] INFO  api.test.UserTests - ******  Deleted User  **********
+23:12:11.835 [main] INFO  api.test.UserTests2 - ******  Creating User  **********
+23:12:13.211 [main] INFO  api.test.UserTests2 - ******  User created  **********
+23:12:13.214 [main] INFO  api.test.UserTests2 - ******  Reading User details  **********
+23:12:14.651 [main] INFO  api.test.UserTests2 - ******  User details are displayed  **********
+23:12:14.658 [main] INFO  api.test.UserTests2 - ******  Updating User details **********
+23:12:16.163 [main] INFO  api.test.UserTests2 - ******  User details are updated  **********
+23:12:17.617 [main] INFO  api.test.UserTests2 - ******  Deleted User  **********
+23:12:33.059 [main] INFO  api.test.StoreTests - ******* Reading Store Inventory  *************
+23:12:34.494 [main] INFO  api.test.StoreTests - ******* Store inventory displayed *************
+23:12:34.500 [main] INFO  api.test.StoreTests - ******* Creating PET Order *************
+23:12:36.040 [main] INFO  api.test.StoreTests - ******* PET Order created *************
+23:12:36.043 [main] INFO  api.test.StoreTests - ******* Get PET details by orderID *************
+23:12:37.374 [main] INFO  api.test.StoreTests - ********* PET details by orderID are displayed *************
+23:12:37.377 [main] INFO  api.test.StoreTests - ******* Delete PET by orderID *************
+23:12:38.774 [main] INFO  api.test.StoreTests - ******* PET by orderID is deleted *************
+23:12:38.780 [main] INFO  api.test.StoreTests2 - ******* Reading Store Inventory  *************
+23:12:40.203 [main] INFO  api.test.StoreTests2 - ******* Store inventory displayed *************
+23:12:40.213 [main] INFO  api.test.StoreTests2 - ******* Creating PET Order *************
+23:12:41.804 [main] INFO  api.test.StoreTests2 - ******* PET Order created *************
+23:12:41.807 [main] INFO  api.test.StoreTests2 - ******* Get PET details by orderID *************
+23:12:43.206 [main] INFO  api.test.StoreTests2 - ********* PET details by orderID are displayed *************
+23:12:43.210 [main] INFO  api.test.StoreTests2 - ******* Delete PET by orderID *************
+23:12:44.573 [main] INFO  api.test.StoreTests2 - ******* PET by orderID is deleted *************

@@ -1,15 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="PetSuite">
+<suite thread-count="5" name="PetStoreSuite">
 	
 <listeners>
 	<listener class-name="api.utilities.ExtentReportManager"></listener>
 </listeners>	
-  <test thread-count="5" name="PetTests">
+
+  <test name="PetTests">
     <classes>
       <class name="api.test.UserTests"/>
       <class name="api.test.UserTests2"/>
-      <!-- <class name="api.test.DataDrivenTests"/>-->
+      <class name="api.test.UserDataDrivenTests"/>
     </classes>
   </test> <!-- PetTests -->
+  
+  <test name="StoreTests">
+    <classes>
+      <class name="api.test.StoreTests"/>
+      <class name="api.test.StoreTests2"/>
+      <class name="api.test.StoreDataDrivenTests"/>
+    </classes>
+  </test> <!-- StoreTests -->
 </suite> <!-- PetSuite -->

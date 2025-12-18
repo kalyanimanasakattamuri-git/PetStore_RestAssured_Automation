@@ -10,8 +10,8 @@ public class UserEndPoints {
 
 	public static Response createUser(User payload){
 		Response response = given()
-								.contentType(ContentType.JSON)
-								.accept(ContentType.JSON)
+								.contentType("application/json")
+								.accept("application/json")
 								.body(payload)
 							.when()
 								.post(Routes.post_url);
@@ -32,8 +32,8 @@ public class UserEndPoints {
 	
 	public static Response updateUser(String userName, User payload){
 		Response response = given()
-								.contentType(ContentType.JSON)
-								.accept(ContentType.JSON)
+								.contentType("application/json")
+								.accept("application/json")
 								.pathParam("username", userName)
 								.body(payload)
 							.when()
